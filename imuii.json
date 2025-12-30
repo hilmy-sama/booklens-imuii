@@ -1,0 +1,9 @@
+{
+  "name": "booklens",
+  "framework": "nextjs",
+  "language": "javascript",
+  "buildCommand": "npm run build",
+  "startCommand": "npm run dev",
+  "domain": "booklens",
+  "email": "24523255@students.uii.ac.id"
+}
